@@ -1,0 +1,32 @@
+﻿name: nutritrack
+description: "A new Flutter project."
+publish_to: 'none'
+version: 2.0.8+77
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.3
+  cloud_firestore: ^5.6.7
+  firebase_storage: ^12.4.5
+  google_sign_in: ^6.3.0
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  http: ^1.4.0
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
