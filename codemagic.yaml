@@ -11,8 +11,8 @@ workflows:
       cocoapods: default
 
       ios_signing:
-        distribution_type: development
-        bundle_identifier: com.example.myapp
+        distribution_type: release
+        bundle_identifier: com.cektro.nutritrack
 
     scripts:
       - name: Install Flutter dependencies
